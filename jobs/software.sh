@@ -15,6 +15,7 @@ APPS=(
   calibre
   zathura
   zathura-plugin-pdf-poppler
+  texlive-scheme-medium
 )
 
 install_zypper "${APPS[@]}"
